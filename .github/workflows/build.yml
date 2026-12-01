@@ -28,6 +28,8 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Generate native Android project
+        env:
+          CI: true
         run: npx expo prebuild --platform android --no-install
 
       - name: Build Android APK
